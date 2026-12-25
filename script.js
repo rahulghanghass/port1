@@ -34,7 +34,8 @@ document.querySelectorAll('[data-copy]').forEach((btn) => btn.addEventListener('
   try {
     await navigator.clipboard.writeText(btn.dataset.copy);
     note.textContent = 'Copied';
+    clearTimeout(note.timer); note.timer = setTimeout(() => { note.textContent = ''; }, 2500);
   } catch {
-    note.textContent = btn.dataset.copy; // clipboard blocked: show it so it can be copied by hand
+    clearTimeout(note.timer); note.textContent = btn.dataset.copy; // clipboard blocked: show it so it can be copied by hand
   }
 }));
