@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahul Singh Ghanghas · Power BI, SQL and reporting</title>
+  <meta name="description" content="Systems analyst at Prince George's County DPIE. Power BI, SSRS, SQL Server, SSIS and Python. Wrote the fee revenue forecast behind DPIE's FY2027 budget.">
+  <meta property="og:title" content="Rahul Singh Ghanghas · Power BI, SQL and reporting">
+  <meta property="og:description" content="Power BI, SQL and the forecast behind a county budget.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0d14">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Rahul Singh Ghanghas, back to top">
+        <span class="brand-mark" aria-hidden="true">[R]</span>
+        Rahul Singh Ghanghas
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#report">Report</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#career">Career</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-light btn-sm" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="top">
+      <p class="kicker">Systems Analyst · Prince George's County DPIE, Maryland</p>
+      <h1>Power BI, SQL and the forecast behind a county budget</h1>
+      <div class="hero-row">
+        <p class="lede">I build the reports, pipelines and forecasts that 25+ supervisors and leaders use across five divisions, from SQL Server tables loaded nightly through SSIS and Python.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/rahulghanghas" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- The career report: the one rich moment -->
+      <div class="canvas" id="report" aria-labelledby="report-h">
+        <div class="canvas-bar">
+          <h2 class="canvas-title" id="report-h">Career report</h2>
+          <span class="canvas-meta">Refreshed Dec 2026</span>
+        </div>
+
+        <div class="canvas-body">
+          <div class="slicer" role="group" aria-label="Filter by employer">
+            <span class="slicer-label">Employer</span>
+            <button type="button" class="chip" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="dpie">DPIE</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="fau">FAU</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="logit">Logit One</button>
+          </div>
+
+          <div class="tiles" aria-live="polite">
+            <article class="tile" data-org="all dpie"><p class="measure">[Receivables Tracked]</p><p class="figure">$8.0M</p><p class="ctx">Pending violation and citation payments, by municipality</p></article>
+            <article class="tile" data-org="all dpie"><p class="measure">[Forecast Error]</p><p class="figure">5–7%</p><p class="ctx">Fee revenue forecast against actuals, FY2027 budget</p></article>
+            <article class="tile" data-org="dpie" hidden><p class="measure">[Hours Saved / Month]</p><p class="figure">12–14</p><p class="ctx">Hand-built reports automated with SQL and VBA</p></article>
+            <article class="tile" data-org="dpie" hidden><p class="measure">[Help Bot Users]</p><p class="figure">1,500</p><p class="ctx">Approximate users of the Copilot Studio bot</p></article>
+            <article class="tile" data-org="all logit"><p class="measure">[Vehicle Delays Cut]</p><p class="figure">35%</p><p class="ctx">Entry and exit times for 500–600 vehicles a month</p></article>
+            <article class="tile" data-org="logit" hidden><p class="measure">[Annual Savings]</p><p class="figure">$100K</p><p class="ctx">Variance analysis on capital project budgets</p></article>
+            <article class="tile" data-org="logit" hidden><p class="measure">[Forecast Accuracy]</p><p class="figure">97%</p><p class="ctx">Monthly reforecasts during month-end close</p></article>
+            <article class="tile" data-org="logit" hidden><p class="measure">[Vehicles / Month]</p><p class="figure">500–600</p><p class="ctx">Analyzed by route, driver and destination</p></article>
+            <article class="tile" data-org="all fau"><p class="measure">[Review Time Cut]</p><p class="figure">25%</p><p class="ctx">Leadership review time with Fabric-backed dashboards</p></article>
+            <article class="tile" data-org="fau" hidden><p class="measure">[Report Cycle Cut]</p><p class="figure">30%</p><p class="ctx">Recurring reports automated with SQL, Python and Excel</p></article>
+            <article class="tile" data-org="fau" hidden><p class="measure">[Spend Validated]</p><p class="figure">$300K+</p><p class="ctx">Annual spend across cost centers, exceptions resolved</p></article>
+            <article class="tile" data-org="fau" hidden><p class="measure">[Event Turnout Lift]</p><p class="figure">15–20%</p><p class="ctx">From one campus event to the next</p></article>
+          </div>
+
+          <div class="canvas-grid">
+            <figure class="panel chart" aria-labelledby="chart-h">
+              <div class="panel-head">
+                <h3 id="chart-h">Before and after</h3>
+                <span class="panel-meta">DPIE · rounded</span>
+              </div>
+              <div class="dumbbells" role="list">
+                <div class="db" role="listitem" aria-label="Reviews meeting SLA, from about 60 percent to 85 percent">
+                  <p class="db-name"><span class="measure">[SLA Met %]</span> Reviews meeting SLA</p>
+                  <div class="db-track"><span class="db-line" style="--a:60%;--b:85%"></span><span class="db-dot db-from" style="--x:60%"></span><span class="db-dot db-to" style="--x:85%"></span></div>
+                  <p class="db-vals"><span>60%</span><b>85%</b></p>
+                </div>
+                <div class="db" role="listitem" aria-label="Month-over-month and year-over-year calculation time, from about 7 minutes to 1 minute">
+                  <p class="db-name"><span class="measure">[Calc Time]</span> Month and year comparisons</p>
+                  <div class="db-track"><span class="db-line" style="--a:10%;--b:70%"></span><span class="db-dot db-from" style="--x:70%"></span><span class="db-dot db-to" style="--x:10%"></span></div>
+                  <p class="db-vals"><span>7 min</span><b>1 min</b></p>
+                </div>
+                <div class="db" role="listitem" aria-label="SQL query run time, from about 10 minutes to 4 or 5 minutes">
+                  <p class="db-name"><span class="measure">[Query Time]</span> SQL query run time</p>
+                  <div class="db-track"><span class="db-line" style="--a:45%;--b:100%"></span><span class="db-dot db-from" style="--x:100%"></span><span class="db-dot db-to" style="--x:45%"></span></div>
+                  <p class="db-vals"><span>10 min</span><b>4–5 min</b></p>
+                </div>
+              </div>
+              <figcaption class="legend"><span><i class="key key-from"></i>Before</span><span><i class="key key-to"></i>After</span><span class="legend-note">Times share a 0–10 minute scale</span></figcaption>
+            </figure>
+
+            <figure class="panel lineage" aria-labelledby="lineage-h">
+              <div class="panel-head">
+                <h3 id="lineage-h">Lineage</h3>
+                <span class="panel-meta">Nightly</span>
+              </div>
+              <ol class="flow">
+                <li><p class="flow-step">Sources</p><p>Infor Momentum, ProjectDox, ePermits, Govolution, SAP</p></li>
+                <li><p class="flow-step">Load</p><p>SSIS and Python into SQL Server, 50–60 tables, after hours</p></li>
+                <li><p class="flow-step">Check</p><p>Daily SQL tests for missing rows, columns and duplicates</p></li>
+                <li><p class="flow-step">Report</p><p>Power BI, SSRS and Excel for 25+ supervisors and leaders</p></li>
+              </ol>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected work -->
+    <section class="section wrap" id="work" aria-labelledby="work-h">
+      <div class="head">
+        <h2 id="work-h">Selected work</h2>
+        <p class="head-note">Four problems from DPIE and what changed</p>
+      </div>
+      <div class="cases">
+        <article class="case case-wide">
+          <p class="case-measure"><span class="measure">[SLA Met %]</span> 60% → 85%</p>
+          <h3>Review SLAs that match how work actually moves</h3>
+          <p>Permit and license reviews kept missing their SLAs. I split each case's cycle time into applicant time and county time with Lean and Kaizen methods and found applicant time was about 60% of the total. DPIE leadership reset the SLAs per permit and license type on that basis, and the share of reviews meeting SLA rose from about 60% to 85% with a lower backlog.</p>
+          <p class="stack">SQL Server · SSRS · Power BI</p>
+        </article>
+        <article class="case">
+          <p class="case-measure"><span class="measure">[Forecast Error]</span> 5–7%</p>
+          <h3>The FY2027 fee revenue forecast</h3>
+          <p>Forecast fee revenue and permit and license volume from several fiscal years of history, with moving averages and seasonality such as the winter drop. Wrote the budget justification and presented it to leadership before it went to the County Executive.</p>
+          <p class="stack">SQL · Python · Power BI · Excel</p>
+        </article>
+        <article class="case">
+          <p class="case-measure"><span class="measure">[Receivables Tracked]</span> $8.0M</p>
+          <h3>Unpaid violations, mapped by municipality</h3>
+          <p>Calculated pending violation and citation payments by municipality, grouped accounts unpaid over 365 days, and built heat maps across 500,000+ records. Divisions used them to hand accounts unpaid for 2 to 3+ years to collection agencies.</p>
+          <p class="stack">SQL window functions · Python · Power BI</p>
+        </article>
+        <article class="case case-wide">
+          <p class="case-measure"><span class="measure">[Dashboards Shipped]</span> 7</p>
+          <h3>Seven dashboards for Permitting and Licensing</h3>
+          <p>Led the Agile build as the only Power BI developer, with kickoffs of 10 to 16 stakeholders each. Built star schemas and a shared semantic model, set up row-level security, moved reports through deployment pipelines and embedded them in SharePoint. Tracing slow DAX in Performance Analyzer and DAX Studio cut comparison time from about 7 minutes to 1.</p>
+          <p class="stack">Power BI · DAX Studio · Tabular Editor · SharePoint</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Career as a Gantt chart -->
+    <section class="section wrap" id="career" aria-labelledby="career-h">
+      <div class="head">
+        <h2 id="career-h">Career</h2>
+        <p class="head-note">Select a bar to read the role</p>
+      </div>
+
+      <div class="gantt">
+        <div class="gantt-axis" aria-hidden="true">
+          <span style="--x:0%">2022</span><span style="--x:20%">2023</span><span style="--x:40%">2024</span><span style="--x:60%">2025</span><span style="--x:80%">2026</span>
+        </div>
+        <div class="gantt-rows" role="tablist" aria-label="Roles">
+          <button class="g-bar" role="tab" id="tab-dpie" aria-controls="role-dpie" aria-selected="true" style="--s:80%;--w:20%">
+            <span class="g-name">DPIE</span><span class="g-dates">Jan 2026 – Present</span>
+          </button>
+          <button class="g-bar" role="tab" id="tab-fau" aria-controls="role-fau" aria-selected="false" tabindex="-1" style="--s:50%;--w:30%">
+            <span class="g-name">FAU</span><span class="g-dates">Jul 2024 – Dec 2025</span>
+          </button>
+          <button class="g-bar" role="tab" id="tab-logit" aria-controls="role-logit" aria-selected="false" tabindex="-1" style="--s:8.333%;--w:26.667%">
+            <span class="g-name">Logit One</span><span class="g-dates">Jun 2022 – Sep 2023</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="role" role="tabpanel" id="role-dpie" aria-labelledby="tab-dpie">
+        <div class="role-head">
+          <h3>Systems Analyst</h3>
+          <p>Prince George's County, Maryland · Department of Permitting, Inspections, and Enforcement</p>
+          <p class="role-dates">Jan 2026 – Present</p>
+        </div>
+        <ul class="role-list">
+          <li>Built about 15 weekly, monthly and ad hoc reports in Power BI, SSRS and Excel for 25+ supervisors and leaders, prioritized by state and County Executive deadlines</li>
+          <li>Built and scheduled daily SSIS and Python pipelines loading 50 to 60 tables from Infor Momentum and ProjectDox into SQL Server</li>
+          <li>Cut SQL query run times from about 10 minutes to 4 or 5 by rewriting joins and subqueries to use existing indexes</li>
+          <li>Recommended corrected SLAs after splitting cycle time, and reviews meeting SLA rose from about 60% to 85%</li>
+          <li>Forecast fee revenue within 5 to 7% of actuals and prepared DPIE's FY2027 budget formulation and justification</li>
+          <li>Resolved about 30 payment exceptions a month and reconciled ACH, card and check payments through Govolution</li>
+          <li>Built a Copilot Studio help bot used by about 1,500 people and a Power Apps request planner for five divisions</li>
+          <li>Applied Microsoft Purview labels, built a SharePoint data dictionary and a stored procedure that runs daily data tests</li>
+          <li>Compiled annual report statistics for the State of Maryland and met every submission deadline</li>
+          <li>Wrote user guides for five divisions, trained a new hire on SQL and SSRS, and trained groups of about 20 staff on rule changes</li>
+        </ul>
+      </div>
+
+      <div class="role" role="tabpanel" id="role-fau" aria-labelledby="tab-fau" hidden>
+        <div class="role-head">
+          <h3>Data Analyst, Student Assistant</h3>
+          <p>Florida Atlantic University</p>
+          <p class="role-dates">Jul 2024 – Dec 2025</p>
+        </div>
+        <ul class="role-list">
+          <li>Cut leadership review time 25% with Power BI dashboards on department KPIs and spending, built on Microsoft Fabric semantic models</li>
+          <li>Cut report cycle time 30% by automating recurring reports with SQL, Python and Excel</li>
+          <li>Wrote SQL with multi-table joins, CTEs and aggregations across cost centers, feeding a Fabric lakehouse and Power BI</li>
+          <li>Ran statistical analysis in R with z-scores, percentiles and standardization on KPI and spending data</li>
+          <li>Validated data with finance, legal and IT and resolved exceptions across cost centers covering $300K+ in annual spend</li>
+          <li>Helped lift event turnout about 15 to 20% between events by tracking attendance, segments and email and Instagram reach</li>
+          <li>Pulled reports from Google Ads, Meta Ads Manager, Campaign Manager 360 and GA4 and tracked ad spend against budget</li>
+          <li>Built a Microsoft Access database and reports on student check-ins, and tracked stories and bugs in Jira</li>
+        </ul>
+      </div>
+
+      <div class="role" role="tabpanel" id="role-logit" aria-labelledby="tab-logit" hidden>
+        <div class="role-head">
+          <h3>Business Analyst</h3>
+          <p>Logit One</p>
+          <p class="role-dates">Jun 2022 – Sep 2023</p>
+        </div>
+        <ul class="role-list">
+          <li>Helped cut vehicle delays about 35% by analyzing entry and exit times for 500 to 600 vehicles a month in Power BI, which also lowered late penalties</li>
+          <li>Found $100K in annual savings through variance analysis on capital project budgets</li>
+          <li>Kept forecasts at 97% accuracy through monthly reforecasts during month-end close</li>
+          <li>Created and closed purchase orders in SAP, confirmed goods receipts and processed vendor invoices within approval limits</li>
+          <li>Checked invoice aging, late payments and duplicate invoices, and reviewed vendor accruals at month end</li>
+          <li>Built Excel and Power BI dashboards on labor utilization, vendor spend and vendor performance for executive reviews</li>
+          <li>Wrote audit-ready SOPs for project accounting and supported audits with PO, invoice and approval records</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section wrap" id="projects" aria-labelledby="projects-h">
+      <div class="head">
+        <h2 id="projects-h">Projects</h2>
+        <p class="head-note">Built on public data, outside work</p>
+      </div>
+      <div class="table-wrap">
+        <table class="grid-table">
+          <thead><tr><th scope="col">Project</th><th scope="col">What it shows</th><th scope="col">Built with</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Commercial Loan Data Governance</th><td>Data quality score raised from 91% to 98% across about 250,000 public SBA 7(a) loans, next to loan exposure</td><td class="mono">Snowflake, SQL, Python, Power BI</td></tr>
+            <tr><th scope="row">Permit Activity</th><td>Permit trends by area from Prince George's County open data, about 100,000 records a month back to 2013</td><td class="mono">Snowflake, SQL, Python, Power BI</td></tr>
+            <tr><th scope="row">Medicare Part D Prescribing</th><td>Drugs, specialties and states with the most claims and drug cost, from public CMS data</td><td class="mono">Power BI, DAX, SQL Server</td></tr>
+            <tr><th scope="row">Hospital Patient Analytics</th><td>Throughput, turnaround and claim denials by insurer, with percentile turnaround and drill-down</td><td class="mono">Power BI, DAX</td></tr>
+            <tr><th scope="row">Campaign Pacing</th><td>Ad spend against budget by campaign, with CTR, cost per click and cost per conversion</td><td class="mono">Power BI, DAX, SQL</td></tr>
+            <tr><th scope="row">Order and Inventory API Checker</th><td>Failed calls, missing fields and wrong record counts from the public DummyJSON store API</td><td class="mono">Python, Postman, REST, Git</td></tr>
+            <tr><th scope="row">Toyota Sales Prediction</th><td>Which cars sell more by color and specifications, modeled in scikit-learn and in Excel regression</td><td class="mono">Python, scikit-learn, Excel</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Skills and credentials -->
+    <section class="section wrap" id="skills" aria-labelledby="skills-h">
+      <div class="head">
+        <h2 id="skills-h">Skills and credentials</h2>
+      </div>
+      <div class="fields">
+        <div class="field"><h3>Power BI</h3><p>DAX, Power Query, semantic models, star schemas, row-level security, deployment pipelines, gateway refresh, DAX Studio, Tabular Editor</p></div>
+        <div class="field"><h3>SQL Server</h3><p>T-SQL, stored procedures, views, window functions, CTEs, query tuning, indexes, SSMS, SQL Server Agent</p></div>
+        <div class="field"><h3>Pipelines</h3><p>SSIS, Python (pandas), REST APIs, JSON, staging and lookup tables, Microsoft Fabric lakehouse, Snowflake</p></div>
+        <div class="field"><h3>Reporting</h3><p>SSRS, Excel (Power Pivot, XLOOKUP, VBA), KPI scorecards, Tableau</p></div>
+        <div class="field"><h3>Governance and testing</h3><p>Microsoft Purview, data dictionaries, automated SQL tests, UAT, regression testing, Postman</p></div>
+        <div class="field"><h3>Finance</h3><p>Revenue forecasting, budget justification, variance analysis, payment reconciliation, receivables, SAP</p></div>
+        <div class="field"><h3>Business analysis</h3><p>BRDs, user stories, acceptance criteria, process maps, gap analysis, Agile, Lean and Kaizen</p></div>
+        <div class="field"><h3>Power Platform and AI</h3><p>Power Apps, Power Automate, Copilot Studio, SharePoint, Microsoft Copilot, Claude, ChatGPT</p></div>
+      </div>
+      <ul class="creds">
+        <li><span class="measure">Certified</span> Microsoft Fabric Analytics Engineer Associate (DP-600), Mar 2026</li>
+        <li><span class="measure">Degree</span> Master of Science, Business Analytics, Florida Atlantic University</li>
+        <li><span class="measure">Certified</span> McGraw Hill Level 4: Excel Black Belt</li>
+        <li><span class="measure">Training</span> HIPAA and compliance, Prince George's County DPIE</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact wrap" id="contact" aria-labelledby="contact-h">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-h">Hiring for Power BI, SQL or reporting work?</h2>
+      <a class="big-mail" href="mailto:rahulghanghas08@gmail.com?subject=Analyst%20role">rahulghanghas08@gmail.com</a>
+      <div class="contact-row">
+        <button class="btn btn-light" type="button" data-copy="rahulghanghas08@gmail.com">Copy email</button>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/rahulghanghas" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="tel:+19548826898">+1 954 882 6898</a>
+        <span class="copy-note" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>Rahul Singh Ghanghas</span>
+    <span class="mono">Updated Dec 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
