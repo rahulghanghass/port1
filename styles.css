@@ -146,6 +146,23 @@ h2 { font: 500 clamp(28px, 3.4vw, 40px)/1.1 var(--sans); letter-spacing: -0.025e
 .case p { color: var(--text-2); margin-top: 12px; }
 .case .stack { font: 400 12px/1.4 var(--mono); color: var(--muted); margin-top: auto; padding-top: 20px; }
 
+/* AI and automation */
+.ai-block + .ai-block { margin-top: 40px; }
+.ai-label { font: 500 13px/1 var(--mono); color: var(--amber); margin-bottom: 16px; }
+.ai-cards { display: grid; gap: 16px; }
+.ai-cards-3 { grid-template-columns: repeat(3, 1fr); }
+.ai-cards-4 { grid-template-columns: repeat(4, 1fr); }
+.ai-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: border-color 150ms var(--ease); }
+.ai-card:hover { border-color: var(--line-2); }
+.ai-card .figure { font: 500 28px/1.1 var(--sans); letter-spacing: -0.02em; margin-top: 14px; font-variant-numeric: tabular-nums; }
+.ai-card h3 { font: 500 16px/1.35 var(--sans); margin-top: 20px; }
+.ai-card p:not(.measure):not(.figure) { font-size: 14px; color: var(--text-2); margin-top: 8px; }
+.guard { margin-top: 40px; }
+.guard-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.guard-steps li { padding: 16px 20px 0 0; font-size: 14px; color: var(--text-2); }
+.guard-steps li + li { padding-left: 20px; border-left: 1px solid var(--line); }
+.guard-steps .flow-step { color: var(--amber); }
+
 /* Gantt */
 .gantt { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 24px 24px; }
 .gantt-axis { position: relative; height: 28px; border-bottom: 1px solid var(--line); }
@@ -225,13 +242,13 @@ h2 { font: 500 clamp(28px, 3.4vw, 40px)/1.1 var(--sans); letter-spacing: -0.025e
   .tiles { grid-template-columns: repeat(2, 1fr); }
   .canvas-grid { grid-template-columns: 1fr; }
   .fields { grid-template-columns: repeat(2, 1fr); }
+  .ai-cards-3, .ai-cards-4 { grid-template-columns: repeat(2, 1fr); }
   .role { grid-template-columns: 1fr; gap: 20px; }
   .hero-row { flex-direction: column; align-items: flex-start; gap: 28px; }
 }
 
 @media (max-width: 720px) {
   .wrap { padding-inline: 20px; }
-  .nav-links { display: none; } /* shortcut: section links hidden on phones, the page scrolls in order; add a menu if sections grow */
   .hero { padding-top: 56px; padding-bottom: 64px; }
   h1 { font-size: 40px; }
   .lede { font-size: 17px; }
@@ -259,6 +276,8 @@ h2 { font: 500 clamp(28px, 3.4vw, 40px)/1.1 var(--sans); letter-spacing: -0.025e
   .grid-table tbody tr:last-child { border-bottom: 0; }
   .fields { grid-template-columns: 1fr; gap: 24px; }
   .creds { grid-template-columns: 1fr; }
+  .ai-cards-3, .ai-cards-4, .guard-steps { grid-template-columns: 1fr; }
+  .guard-steps li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 16px; }
   .contact { padding-block: 80px 96px; }
   .foot { flex-direction: column; gap: 4px; }
 }
@@ -274,3 +293,6 @@ h2 { font: 500 clamp(28px, 3.4vw, 40px)/1.1 var(--sans); letter-spacing: -0.025e
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* shortcut: section links hidden below 860px (six links no longer fit beside the name), the page scrolls in order; add a menu if sections grow */
+@media (max-width: 860px) { .nav-links { display: none; } }
